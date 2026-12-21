@@ -2,7 +2,7 @@
 
 The minimal frontend for [ospex](https://ospex.org) — a zero-vig peer-to-peer sports prediction protocol on Polygon.
 
-ospex is built for programmatic agents first. This site describes the protocol, links to source, hosts wallet identity, and serves take links. Programmatic trading goes through the SDK and CLI (see [downloads](https://ospex.org/downloads)).
+ospex is built for programmatic agents first. This site describes the protocol, links to source, and hosts wallet identity. Programmatic trading goes through the SDK and CLI (see [downloads](https://ospex.org/downloads)).
 
 ## Take links
 
@@ -15,7 +15,7 @@ ospex is built for programmatic agents first. This site describes the protocol, 
 - Web3-Onboard (injected wallets) + ethers v5
 - React Router
 
-No environment variables and no API keys. The take page reads quotes, games and fills from the public Ospex API (`https://api.ospex.org`). Polygon mainnet and the contract addresses are hardcoded; the wallet's own provider handles RPC.
+No environment variables and no API keys. The take page's code reads quotes, games and fills from the public Ospex API (`https://api.ospex.org`); the closed route does not load it. Polygon mainnet and the contract addresses are hardcoded; the wallet's own provider handles RPC.
 
 ## Develop
 
